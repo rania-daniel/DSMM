@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Blush & Beige | Bridgerton Collection</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+
+<style>
+:root{
+--beige:#f6efe7;
+--pink:#e5a8b5;
+--deepPink:#c97c8f;
+--gold:#c6a15b;
+--lavender:#d7c7e6;
+--dark:#3d3d3d;
+}
+
+*{margin:0;padding:0;box-sizing:border-box;}
+
+body{
+font-family:'Poppins',sans-serif;
+background:var(--beige);
+color:var(--dark);
+line-height:1.6;
+}
+
+h1,h2,h3{
+font-family:'Playfair Display',serif;
+margin-bottom:1rem;
+}
+
+header{
+background:white;
+position:sticky;
+top:0;
+z-index:1000;
+box-shadow:0 4px 15px rgba(0,0,0,0.08);
+}
+
+nav{
+max-width:1200px;
+margin:auto;
+padding:1rem;
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+.logo{
+color:var(--gold);
+font-size:1.4rem;
+font-weight:700;
+}
+
+nav ul{
+display:flex;
+gap:1.2rem;
+list-style:none;
+}
+
+nav a{
+text-decoration:none;
+color:var(--dark);
+font-weight:500;
+}
+
+nav a:hover{
+color:var(--deepPink);
+}
+
+section{
+max-width:1200px;
+margin:auto;
+padding:4rem 1.5rem;
+}
+
+.btn{
+display:inline-block;
+padding:0.8rem 1.6rem;
+background:var(--pink);
+color:white;
+border-radius:30px;
+text-decoration:none;
+margin-top:1rem;
+transition:0.3s;
+border:none;
+cursor:pointer;
+}
+
+.btn:hover{
+background:var(--deepPink);
+}
+
+.hero{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:2rem;
+align-items:center;
+}
+
+.hero img{
+width:100%;
+border-radius:20px;
+}
+
+.offer{
+background:linear-gradient(to right,var(--lavender),var(--pink));
+color:white;
+padding:3rem;
+border-radius:20px;
+text-align:center;
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:1.5rem;
+margin-top:2rem;
+}
+
+.grid img{
+width:100%;
+border-radius:20px;
+}
+
+.card{
+background:white;
+padding:2rem;
+border-radius:20px;
+box-shadow:0 10px 20px rgba(0,0,0,0.07);
+text-align:center;
+}
+
+.card img{
+width:100%;
+border-radius:15px;
+margin-bottom:1rem;
+}
+
+.price{
+color:var(--gold);
+font-weight:600;
+margin:0.5rem 0;
+}
+
+form{
+background:white;
+padding:2rem;
+border-radius:20px;
+box-shadow:0 8px 20px rgba(0,0,0,0.07);
+max-width:600px;
+margin:auto;
+}
+
+form input, form select, form textarea{
+width:100%;
+padding:0.8rem;
+margin:0.5rem 0 1rem 0;
+border-radius:10px;
+border:1px solid #ccc;
+}
+
+iframe{
+width:100%;
+height:300px;
+border:none;
+border-radius:20px;
+margin-top:1rem;
+}
+
+footer{
+background:white;
+padding:2rem;
+text-align:center;
+margin-top:3rem;
+}
+
+@media(max-width:768px){
+.hero{grid-template-columns:1fr;}
+nav ul{flex-wrap:wrap;justify-content:center;}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<nav>
+<div class="logo">Blush & Beige – Bridgerton Collection</div>
+<ul>
+<li><a href="#home">Home</a></li>
+<li><a href="#bridgerton">Bridgerton</a></li>
+<li><a href="#gallery">Gallery</a></li>
+<li><a href="#shop">Shop</a></li>
+<li><a href="#booking">Book</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+</header>
+
+<!-- HOME -->
+<section id="home">
+<div class="hero">
+<div>
+<h1>Regency Romance Reimagined</h1>
+<p>
+Luxury nail couture inspired by Bridgerton aesthetics —
+florals, pearls, gold detailing and soft blush palettes.
+</p>
+<a href="#bridgerton" class="btn">Explore Collection</a>
+</div>
+<img src="gallery1.jpg">
+</div>
+</section>
+
+<!-- BRIDGERTON -->
+<section id="bridgerton">
+<div class="offer">
+<h2>The Bridgerton Collection</h2>
+<p>Seasonal floral art • Gold accents • Nude blush elegance</p>
+<p><strong>15% Off on All Bridgerton Designs</strong></p>
+<a href="#booking" class="btn">Book Now</a>
+</div>
+</section>
+
+<!-- GALLERY -->
+<section id="gallery">
+<h2>Design Gallery</h2>
+<div class="grid">
+<img src="gallery1.jpg">
+<img src="gallery2.jpg">
+<img src="gallery3.jpg">
+<img src="gallery4.jpg">
+<img src="gallery5.jpg">
+<img src="gallery6.jpg">
+<img src="gallery7.jpg">
+<img src="gallery8.jpg">
+</div>
+</section>
+
+<!-- SHOP -->
+<section id="shop">
+<h2>Nail Polish & Care Essentials</h2>
+<div class="grid">
+
+<div class="card">
+<img src="kit1.jpg">
+<h3>Luxury Pink Manicure Kit</h3>
+<p>Complete stainless steel grooming set</p>
+<div class="price">₹1,299</div>
+<button class="btn">Add to Cart</button>
+</div>
+
+<div class="card">
+<img src="kit2.jpg">
+<h3>18-Piece Purple Grooming Set</h3>
+<p>Premium manicure & pedicure tools</p>
+<div class="price">₹1,599</div>
+<button class="btn">Add to Cart</button>
+</div>
+
+<div class="card">
+<img src="polish1.jpg">
+<h3>Classic Crimson Polish</h3>
+<p>High-gloss salon finish</p>
+<div class="price">₹499</div>
+<button class="btn">Add to Cart</button>
+</div>
+
+<div class="card">
+<img src="polish2.jpg">
+<h3>Morgan Taylor Deep Red</h3>
+<p>Professional lacquer formula</p>
+<div class="price">₹699</div>
+<button class="btn">Add to Cart</button>
+</div>
+
+<div class="card">
+<img src="polish3.jpg">
+<h3>Luxury Wine Shade</h3>
+<p>Long-lasting gel finish</p>
+<div class="price">₹599</div>
+<button class="btn">Add to Cart</button>
+</div>
+
+</div>
+</section>
+
+<!-- BOOKING -->
+<section id="booking">
+<h2>Book an Appointment</h2>
+<form>
+<label>Full Name</label>
+<input type="text" required>
+
+<label>Email</label>
+<input type="email" required>
+
+<label>Select Service</label>
+<select>
+<option>Bridgerton Floral Art</option>
+<option>Gel Manicure</option>
+<option>Luxury Pedicure</option>
+</select>
+
+<label>Select Date</label>
+<input type="date">
+
+<label>Additional Notes</label>
+<textarea rows="4"></textarea>
+
+<button type="submit" class="btn">Confirm Booking</button>
+</form>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+<h2>Visit Our Salon</h2>
+<p>📍 Kochi, Kerala | 📞 +91 98765 43210</p>
+<a href="https://instagram.com" target="_blank" class="btn">
+<i class="fa-brands fa-instagram"></i> Follow on Instagram
+</a>
+<iframe src="https://www.google.com/maps?q=kochi%20kerala&output=embed"></iframe>
+</section>
+
+<footer>
+<p>© 2026 Blush & Beige | Bridgerton Collection</p>
+</footer>
+
+</body>
+</html>
